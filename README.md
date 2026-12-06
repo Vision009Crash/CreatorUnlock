@@ -8,7 +8,8 @@ When you open the creator, the mod loads the item list from the server: everythi
 
 Want items that aren't in any store or chest? Put their IDs in `BepInEx/config/CreatorUnlock/extra_items.txt`, one per line.
 
-By default it only works when making a new character. You can change that in `BepInEx/config/vision009crash.creatorunlock.cfg`. Or clickin F1.
+By default it only works when making a new character. You can change that in `BepInEx/config/vision009crash.creatorunlock.cfg`. Or press F1.
+Also you can unlock all clothes in the maker. If you want to turn it off/on you can do it in config.
 
 ## Install
 
