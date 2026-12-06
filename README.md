@@ -12,4 +12,4 @@ By default it only works when making a new character. You can change that in `Be
 
 ## Install
 
-Download `BepInEx/plugins/CreatorUnlock.dll`. and put it into plugins folder.
+Download `CreatorUnlock.dll`. and put it into plugins folder.
